@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Nexus Digital Marketing Agency</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">Nexus</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-cta">Get Started</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">Our Portfolio</div>
+            <h1 class="hero-title">Success Stories & Results</h1>
+            <p class="hero-subtitle">
+                Discover how we've helped businesses transform their digital presence and achieve remarkable growth.
+            </p>
+        </div>
+    </section>
+
+    <!-- Portfolio Filter -->
+    <section class="portfolio-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="seo">SEO</button>
+                <button class="filter-btn" data-filter="social">Social Media</button>
+                <button class="filter-btn" data-filter="ppc">PPC</button>
+                <button class="filter-btn" data-filter="content">Content</button>
+                <button class="filter-btn" data-filter="strategy">Strategy</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-showcase">
+        <div class="container">
+            <div class="portfolio-grid">
+                <!-- Featured Case Study -->
+                <div class="portfolio-item featured" data-category="seo ppc">
+                    <div class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <div class="featured-badge">Featured Case Study</div>
+                            <h3>E-Commerce Growth Acceleration</h3>
+                            <p>TechStart Inc. - SaaS Platform</p>
+                            <div class="case-results">
+                                <div class="result-item">
+                                    <span class="result-number">250%</span>
+                                    <span class="result-label">Revenue Increase</span>
+                                </div>
+                                <div class="result-item">
+                                    <span class="result-number">180%</span>
+                                    <span class="result-label">Organic Traffic</span>
+                                </div>
+                                <div class="result-item">
+                                    <span class="result-number">6 months</span>
+                                    <span class="result-label">Time to Results</span>
+                                </div>
+                            </div>
+                            <a href="#" class="portfolio-btn">Read Full Case Study</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 2 -->
+                <div class="portfolio-item" data-category="social content">
+                    <div class="portfolio-image social-gradient">
+                        <div class="portfolio-overlay">
+                            <h3>Brand Awareness Campaign</h3>
+                            <p>FashionHub - Retail Brand</p>
+                            <div class="case-results">
+                                <div class="result-item">
+                                    <span class="result-number">5M+</span>
+                                    <span class="result-label">Impressions</span>
+                                </div>
+                                <div class="result-item">
+                                    <span class="result-number">300K</span>
+                                    <span class="result-label">Engagements</span>
+                                </div>
+                            </div>
+                            <a href="#" class="portfolio-btn">View Case Study</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 3 -->
+                <div class="portfolio-item" data-category="social ppc">
+                    <div class="portfolio-image strategy-gradient">
+                        <div class="portfolio-overlay">
+                            <h3>Social Media Strategy</h3>
+                            <p>GrowthCorp - B2B Services</p>
+                            <div class="case-results">
+                                <div class="result-item">
+                                    <span class="result-number">300%</span>
+                                    <span class="result-label">Engagement Growth</span>
+                                </div>
+                                <div class="result-item">
+                                    <span class="result-number">150%</span>
+                                    <span class="result-label">Lead Generation</span>
+                                </div>
+                            </div>
+                            <a href="#" class="portfolio-btn">View Case Study</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 4 -->
+                <div class="portfolio-item" data-category="seo content">
+                    <div class="portfolio-image seo-gradient">
+                        <div class="portfolio-overlay">
+                            <h3>SEO Content Strategy</h3>
+                            <p>HealthTech Solutions</p>
+                            <div class="case-results">
+                                <div class="result-item">
+                                    <span class="result-number">Top 3</span>
+                                    <span class="result-label">Search Rankings</span>
+                                </div>
+                                <div class="result-item">
+                                    <span class="result-number">200%</span>
+                                    <span class="result-label">Organic Traffic</span>
+                                </div>
+                            </div>
+                            <a href="#" class="portfolio-btn">View Case Study</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 5 -->
+                <div class="portfolio-item" data-category="ppc strategy">
+                    <div class="portfolio-image ppc-gradient">
+                        <div class="portfolio-overlay">
+                            <h3>Google Ads Optimization</h3>
+                            <p>Local Fitness Centers</p>
+                            <div class="case-results">
+                                <div class="result-item">
+                                    <span class="result-number">400%</span>
+                                    <span class="result-label">ROI Improvement</span>
+                                </div>
+                                <div class="result-item">
+                                    <span class="result-number">60%</span>
+                                    <span class="result-label">Cost Reduction</span>
+                                </div>
+                            </div>
+                            <a href="#" class="portfolio-btn">View Case Study</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 6 -->
+                <div class="portfolio-item" data-category="content strategy">
+                    <div class="portfolio-image content-gradient">
+                        <div class="portfolio-overlay">
+                            <h3>Content Marketing Success</h3>
+                            <p>Finance Advisors Ltd</p>
+                            <div class="case-results">
+                                <div class="result-item">
+                                    <span class="result-number">500K</span>
+                                    <span class="result-label">Blog Visitors</span>
+                                </div>
+                                <div class="result-item">
+                                    <span class="result-number">50%</span>
+                                    <span class="result-label">Lead Conversion</span>
+                                </div>
+                            </div>
+                            <a href="#" class="portfolio-btn">View Case Study</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 7 -->
+                <div class="portfolio-item" data-category="social seo">
+                    <div class="portfolio-image social-gradient">
+                        <div class="portfolio-overlay">
+                            <h3>Multi-Channel Campaign</h3>
+                            <p>Restaurant Chain</p>
+                            <div class="case-results">
+                                <div class="result-item">
+                                    <span class="result-number">800%</span>
+                                    <span class="result-label">Social Growth</span>
+                                </div>
+                                <div class="result-item">
+                                    <span class="result-number">120%</span>
+                                    <span class="result-label">Foot Traffic</span>
+                                </div>
+                            </div>
+                            <a href="#" class="portfolio-btn">View Case Study</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 8 -->
+                <div class="portfolio-item" data-category="strategy">
+                    <div class="portfolio-image strategy-gradient">
+                        <div class="portfolio-overlay">
+                            <h3>Digital Transformation</h3>
+                            <p>Manufacturing Company</p>
+                            <div class="case-results">
+                                <div class="result-item">
+                                    <span class="result-number">1000%</span>
+                                    <span class="result-label">Online Sales</span>
+                                </div>
+                                <div class="result-item">
+                                    <span class="result-number">200%</span>
+                                    <span class="result-label">Market Reach</span>
+                                </div>
+                            </div>
+                            <a href="#" class="portfolio-btn">View Case Study</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Case Studies -->
+    <section class="detailed-cases">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">In-Depth Analysis</span>
+                <h2 class="section-title">Featured Case Studies</h2>
+                <p class="section-subtitle">
+                    Deep dive into our most successful campaigns and the strategies behind them
+                </p>
+            </div>
+            <div class="case-studies">
+                <div class="case-study">
+                    <div class="case-content">
+                        <div class="case-badge">Featured Case</div>
+                        <h3>E-Commerce Revenue Explosion</h3>
+                        <p class="case-description">
+                            When TechStart Inc. approached us, they were struggling with low online visibility and stagnant growth. 
+                            We implemented a comprehensive digital marketing strategy that transformed their entire online presence.
+                        </p>
+                        <div class="case-challenge">
+                            <h4>The Challenge</h4>
+                            <p>TechStart Inc. had a great product but was invisible online. Their website received minimal traffic, 
+                            and their conversion rates were below industry standards. They needed a complete digital overhaul.</p>
+                        </div>
+                        <div class="case-solution">
+                            <h4>Our Solution</h4>
+                            <ul>
+                                <li>Complete SEO audit and technical optimization</li>
+                                <li>Content marketing strategy with 50+ blog posts</li>
+                                <li>Google Ads campaign with advanced targeting</li>
+                                <li>Social media presence across 6 platforms</li>
+                                <li>Email marketing automation setup</li>
+                            </ul>
+                        </div>
+                        <div class="case-results-detailed">
+                            <h4>Results Achieved</h4>
+                            <div class="results-grid">
+                                <div class="result-card">
+                                    <div class="result-icon">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <div class="result-info">
+                                        <span class="result-number">250% Revenue Growth</span>
+                                        <span class="result-description">Quarter over quarter increase</span>
+                                    </div>
+                                </div>
+                                <div class="result-card">
+                                    <div class="result-icon">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <div class="result-info">
+                                        <span class="result-number">180% Traffic Increase</span>
+                                        <span class="result-description">Organic and paid combined</span>
+                                    </div>
+                                </div>
+                                <div class="result-card">
+                                    <div class="result-icon">
+                                        <i class="fas fa-bullseye"></i>
+                                    </div>
+                                    <div class="result-info">
+                                        <span class="result-number">300% ROI</span>
+                                        <span class="result-description">Return on ad spend</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#" class="case-link">Read Complete Case Study <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="case-study">
+                    <div class="case-content">
+                        <div class="case-badge">Success Story</div>
+                        <h3>Social Media Brand Building</h3>
+                        <p class="case-description">
+                            FashionHub came to us wanting to establish themselves as a leading voice in sustainable fashion. 
+                            They needed a social media strategy that would build authentic engagement and drive sales.
+                        </p>
+                        <div class="case-challenge">
+                            <h4>The Challenge</h4>
+                            <p>FashionHub had minimal social media presence and struggled to connect with their target audience 
+                            of environmentally conscious consumers aged 18-35.</p>
+                        </div>
+                        <div class="case-solution">
+                            <h4>Our Solution</h4>
+                            <ul>
+                                <li>Comprehensive social media audit and strategy</li>
+                                <li>Content calendar with 90+ posts per month</li>
+                                <li>Influencer partnership program</li>
+                                <li>User-generated content campaigns</li>
+                                <li>Social commerce integration</li>
+                            </ul>
+                        </div>
+                        <div class="case-results-detailed">
+                            <h4>Results Achieved</h4>
+                            <div class="results-grid">
+                                <div class="result-card">
+                                    <div class="result-icon">
+                                        <i class="fas fa-eye"></i>
+                                    </div>
+                                    <div class="result-info">
+                                        <span class="result-number">5M+ Impressions</span>
+                                        <span class="result-description">Across all platforms</span>
+                                    </div>
+                                </div>
+                                <div class="result-card">
+                                    <div class="result-icon">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                    <div class="result-info">
+                                        <span class="result-number">300K Engagements</span>
+                                        <span class="result-description">Likes, comments, shares</span>
+                                    </div>
+                                </div>
+                                <div class="result-card">
+                                    <div class="result-icon">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </div>
+                                    <div class="result-info">
+                                        <span class="result-number">150% Sales Boost</span>
+                                        <span class="result-description">Direct from social media</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#" class="case-link">Read Complete Case Study <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section class="industries">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Expertise</span>
+                <h2 class="section-title">Industries We Serve</h2>
+                <p class="section-subtitle">
+                    From startups to enterprises, we have experience across diverse industries
+                </p>
+            </div>
+            <div class="industries-grid">
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Technology & SaaS</h3>
+                    <p>Helping tech companies acquire users and scale their platforms</p>
+                    <div class="industry-stats">
+                        <span>50+ Tech Clients</span>
+                        <span>300% Avg Growth</span>
+                    </div>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3>E-Commerce & Retail</h3>
+                    <p>Driving online sales and building loyal customer bases</p>
+                    <div class="industry-stats">
+                        <span>100+ Retail Partners</span>
+                        <span>250% Revenue Increase</span>
+                    </div>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Healthcare & Wellness</h3>
+                    <p>Connecting healthcare providers with patients digitally</p>
+                    <div class="industry-stats">
+                        <span>75+ Health Clients</span>
+                        <span>400% Patient Engagement</span>
+                    </div>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education & Training</h3>
+                    <p>Helping educational institutions reach and enroll students</p>
+                    <div class="industry-stats">
+                        <span>60+ Education Clients</span>
+                        <span>200% Enrollment Growth</span>
+                    </div>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>B2B Services</h3>
+                    <p>Generating high-quality leads for B2B companies</p>
+                    <div class="industry-stats">
+                        <span>80+ B2B Partners</span>
+                        <span>350% Lead Generation</span>
+                    </div>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Food & Hospitality</h3>
+                    <p>Building online presence for restaurants and food brands</p>
+                    <div class="industry-stats">
+                        <span>40+ Restaurant Clients</span>
+                        <span>180% Foot Traffic</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="portfolio-testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Client Feedback</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Nexus Digital transformed our online presence completely. The results speak for themselves - our revenue has increased by 250% since we started working with them."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>CEO, TechStart Inc.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The team's expertise in digital marketing is unmatched. They helped us achieve 5 million impressions and significantly boosted our brand awareness."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Michael Chen</h4>
+                                <p>Marketing Director, FashionHub</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Working with Nexus has been a game-changer for our business. Their data-driven approach and transparent reporting gave us complete confidence."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Emily Rodriguez</h4>
+                                <p>Founder, GrowthCorp</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="portfolio-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Be Our Next Success Story?</h2>
+                <p>Let's discuss how we can help transform your business with proven digital marketing strategies.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn-primary">Start Your Project</a>
+                    <a href="services.html" class="btn-secondary">View Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <span class="logo-icon">◆</span>
+                        <span class="logo-text">Nexus</span>
+                    </div>
+                    <p>Transforming brands through innovative digital marketing strategies.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html">SEO Optimization</a></li>
+                        <li><a href="services.html">Social Media</a></li>
+                        <li><a href="services.html">Content Creation</a></li>
+                        <li><a href="services.html">PPC Advertising</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="portfolio.html">Our Work</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get the latest marketing insights.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Nexus Digital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
